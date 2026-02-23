@@ -1,0 +1,33 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+  
+}
+.div-h1 h1{
+    font-size: 45px; 
+    position: relative;
+    left: 20px;
+}
+.div-ob{
+    display: flex;
+    align-items: center;
+    justify-content: right;
+    gap: 150px;
+    
+}
+.div-text{
+    font-size: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+p{
+    color: gray;
+}
+.div-p{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
